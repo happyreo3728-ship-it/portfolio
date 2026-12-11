@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | 可愛い×伝わるWebデザイン＆制作</title>
+<!-- Google Fonts：丸みがあって読みやすい日本語フォント -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style2.css">
+</head>
+<body>
+<canvas id="tokimekiCosmicCanvas" class="tokimeki-bg-canvas" aria-hidden="true"></canvas>
+
+<!-- ヘッダー -->
+<header class="header">
+
+<div class="header-inner">
+<a href="#" class="logo">My Portfolio<span>.</span></a>
+<nav class="nav">
+<a href="#works">Works</a>
+<a href="#skills">Skills</a>
+<a href="#about">About</a>
+<a href="#contact" class="nav-btn">Contact</a>
+</nav>
+</div>
+</header>
+
+<!-- ファーストビュー -->
+<section class="hero">
+<div class="container hero-inner">
+<p class="hero-tag">Web Design &amp; Frontend Development</p>
+<h1 class="hero-title">
+「可愛い」と「使いやすさ」で、<br>
+想いが届くWebサイトを形にします。
+</h1>
+<p class="hero-lead">
+デザインからコーディング・公開まで一貫して対応。<br>
+PCでもスマホでも心地よく見られるサイト制作をお届けします。
+</p>
+<a href="#works" class="btn-primary">制作実績を見る ↓</a>
+</div>
+</section>
+
+<!-- 作品紹介（PC・スマホ WebPモックアップ集） -->
+<section id="works" class="section works">
+<div class="container">
+<div class="section-header">
+<span class="en-title">Works</span>
+<h2>制作実績</h2>
+<p class="section-desc">PC・スマートフォン両対応のレスポンシブデザインで制作しています。</p>
+</div>
+
+<div class="works-grid">
+<!-- 作品カード 1 -->
+<article class="work-card">
+<div class="mockup-frame">
+<!-- ★ここにPCとスマホが並んだWebPモックアップ画像を指定 -->
+<img src="images/gaku1.webp" alt="Maison de Lueursの家具ブランドサイトのモックアップ" loading="lazy">
+<span class="work-badge">家具ブランドサイト</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">家具ブランド Maison de Lueurs</h3>
+<p class="work-desc">
+上質な家具と職人の技が息づく、Maison de Lueursのブランドサイト。理想の空間を伝えるビジュアルと、家具の魅力を見やすく紹介する構成にしています。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>ブランドサイト制作 / レスポンシブ対応</li>
+<li><strong>使用ツール：</strong>Photoshop / VS Code</li>
+</ul>
+<a href="https://happyreo3728-ship-it.github.io/maison-de-lueurs/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 2 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/yasai-mockup.webp" alt="農園直販Webアプリのモックアップ" loading="lazy">
+<span class="work-badge">Webアプリ・UI</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">産直野菜のオンライン販売・管理サイト</h3>
+<p class="work-desc">
+新鮮な野菜を直感的に購入できるEC・管理プロトタイプ。スマホ片手にリアルタイムで在庫状況や注文管理ができるUIを設計しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>UIデザイン / フロントエンド / バックエンド連携</li>
+<li><strong>使用技術：</strong>HTML / CSS / Python (FastAPI)</li>
+</ul>
+<a href="https://yasai-chokubai-sistem.onrender.com" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 3 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/kekonshki-mockup.webp" alt="ウェディング招待サイトのモックアップ" loading="lazy">
+<span class="work-badge">LP・イベントサイト</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">オリジナル ウェディング案内サイト</h3>
+<p class="work-desc">
+ゲストがスマホで招待状や会場案内を楽しく確認できる特設ページ。温かみのあるイラスト・装飾とスムーズなスクロール演出を取り入れました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・構成 / デザイン / コーディング</li>
+<li><strong>使用ツール：</strong>Photopea / HTML / CSS / JavaScript</li>
+</ul>
+<a href="https://happyreo3728-ship-it.github.io/koko-/kekonshiki/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 4 -->
+<article class="work-card">
+<div class="mockup-frame">
+<!-- ★ここにPCとスマホが並んだWebPモックアップ画像を指定 -->
+<img src="images/room2-mockup.webp" alt="リアルタイム内見・物件管理Webアプリのモックアップ" loading="lazy">
+<span class="work-badge">Python / Webアプリ</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">RoomStream Pro（空き部屋・内見管理アプリ）</h3>
+<p class="work-desc">
+Pythonで制作したリアルタイム内見録画・物件検索・原状回復エビデンス管理アプリ。空き部屋一覧の検索やステータス絞り込みをPC・スマホ両方から快適に操作できるよう設計しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・設計 / フロントエンド・バックエンド実装 / デプロイ</li>
+<li><strong>使用ツール：</strong>Python / HTML・CSS / Render</li>
+</ul>
+<a href="https://room2-50ds.onrender.com" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 5 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/hanabi.webp" alt="花火と夜景を楽しむインタラクティブサイトのモックアップ" loading="lazy">
+<span class="work-badge">インタラクティブ・LP</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">夜空の花火体験サイト</h3>
+<p class="work-desc">
+夜景と花火の幻想的な雰囲気を楽しめるインタラクティブな特設ページ。浴衣姿の印象的なビジュアルと、スマートフォンでも操作しやすいシンプルなボタン配置を重視しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>デザイン / HTML・CSS / インタラクション実装</li>
+<li><strong>使用ツール：</strong>Photoshop / VS Code / JavaScript</li>
+</ul>
+<a href="https://st964708.static.jp/type01/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 6 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/ohana.webp" alt="花と蝶々が舞うお花ガーデンのモックアップ" loading="lazy">
+<span class="work-badge">インタラクティブ・LP</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">お花ガーデン ファンタジーサイト</h3>
+<p class="work-desc">
+花や蝶々が優しく動く、夢のようなお花ガーデンのサイトです。明るいグリーンとカラフルなモチーフを使い、PC・スマートフォンのどちらでも可愛らしい世界観を楽しめるレイアウトにしました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>デザイン / HTML・CSS / インタラクション実装</li>
+<li><strong>使用ツール：</strong>Photoshop / VS Code / JavaScript</li>
+</ul>
+<a href="images/ohana.webp" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 7 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/gita1.webp" alt="gita1の制作実績画像" loading="lazy">
+</div>
+<div class="work-body">
+<a href="https://happyreo3728-ship-it.github.io/maison-de-lueurs/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 8 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/wagasi-mockup.webp" alt="和菓子専門店のWebサイトモックアップ" loading="lazy">
+</div>
+<div class="work-body">
+<a href="https://st964708.static.jp/wakasi/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- できること・スキル -->
+<section id="skills" class="section skills">
+<div class="container">
+<div class="section-header">
+<span class="en-title">Skills</span>
+<h2>できること・スキル</h2>
+</div>
+
+<div class="skills-grid">
+<div class="skill-card">
+<div class="skill-icon">🎨</div>
+<h3>Webデザイン・画像制作</h3>
+<p class="skill-tools">Photoshop / Photopea / Squoosh</p>
+<p class="skill-text">
+ターゲットに寄り添う優しい・可愛いデザインが得意です。バナーやロゴ制作、表示速度を高めるWebP画像への最適化まで丁寧に対応します。
+</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-icon">💻</div>
+<h3>Webサイト構築</h3>
+<p class="skill-tools">HTML / CSS / JavaScript / TypeScript</p>
+<p class="skill-text">
+デザインの意図を忠実に再現し、PC・タブレット・スマホのどの画面でも崩れないレスポンシブなWebサイトを実装します。
+</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-icon">⚙️</div>
+<h3>アプリ開発・公開サポート</h3>
+<p class="skill-tools">React / Python / GitHub / Vercel</p>
+<p class="skill-text">
+動きのあるUI実装や小規模なWebアプリケーション開発、サーバーへの公開作業までワンストップでご相談いただけます。
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 自己紹介・これまでの経験 -->
+<section id="about" class="section about">
+<div class="container">
+<div class="section-header">
+<span class="en-title">About</span>
+<h2>自己紹介・これまでの歩み</h2>
+</div>
+
+<div class="about-box">
+<div class="about-avatar">
+<img src="https://placehold.co/300x300/ffe4e8/d67a8c?text=Profile" alt="プロフィールアイコン">
+</div>
+<div class="about-content">
+<h3>はじめまして！Webデザイナー・フロントエンドエンジニアです。</h3>
+<p>
+デザインツール（Photoshop / Photopea）を用いたグラフィック制作と、HTML/CSS・JavaScript・Pythonを用いたWeb開発の両方を学び、実践しています。「見る人がホッとする可愛さ」と「迷わず使える分かりやすさ」を大切に制作しています。
+</p>
+
+<div class="history-box">
+<h4>これまでの制作・経験（一部抜粋）</h4>
+<ul class="history-list">
+<li>
+<span class="history-tag">Web制作</span>
+店舗・ブランド向けWebサイト（和菓子店サイト・観光案内サイト等）のデザイン・コーディング
+</li>
+<li>
+<span class="history-tag">アプリ開発</span>
+PythonやReactを用いた直販サイトプロトタイプ・便利ツールの設計・公開
+</li>
+<li>
+<span class="history-tag">グラフィック</span>
+Web用バナー、ロゴデザイン、PC・スマホモックアップ制作およびWebP軽量化対応
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- お問い合わせ -->
+<section id="contact" class="section contact">
+<div class="container contact-inner">
+<span class="en-title">Contact</span>
+<h2>お仕事のご相談・お問い合わせ</h2>
+<p>
+Webサイト制作、LPデザイン、バナー作成など、<br>
+小さなご相談からでもお気軽にお声がけください。丁寧・迅速にご返信いたします。
+</p>
+<a href="mailto:example@example.com" class="btn-primary">メールで相談する ✉️</a>
+</div>
+</section>
+
+<!-- フッター -->
+<footer class="footer">
+    <nav class="footer-nav">
+        <a href="#works">Works</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+    </nav>
+    <p>&copy; 2026 My Portfolio.Works・Skills・About ・All Rights Reserved.</p>
+</footer>
+<script>
+(() => {
+const canvas = document.getElementById("tokimekiCosmicCanvas");
+if (!canvas) return;
+const ctx = canvas.getContext("2d");
+
+let width = 0;
+let height = 0;
+let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+const resize = () => {
+width = window.innerWidth;
+height = window.innerHeight;
+dpr = Math.min(window.devicePixelRatio || 1, 2);
+canvas.width = Math.floor(width * dpr);
+canvas.height = Math.floor(height * dpr);
+ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+resize();
+window.addEventListener("resize", resize);
+
+const rand = (min, max) => min + Math.random() * (max - min);
+
+// 星空
+const stars = [];
+
+// 惑星
+const planets = [];
+
+const shootingStars = [];
+
+const spawnShootingStar = () => {
+shootingStars.push({
+x: rand(width * 0.1, width * 0.8),
+y: rand(0, height * 0.35),
+vx: rand(5, 9),
+vy: rand(2.5, 5),
+life: 1
+});
+};
+
+
+const drawPlanet = (planet, now) => {
+const x = planet.x * width;
+const y = planet.y * height;
+const r = planet.r * (width < 560 ? 0.72 : 1);
+const floatY = Math.sin(now * 0.00018 + planet.phase) * 8;
+
+ctx.save();
+ctx.translate(x, y + floatY);
+
+if (planet.ring) {
+ctx.save();
+ctx.rotate(-0.25);
+ctx.strokeStyle = "rgba(220, 225, 255, 0.48)";
+ctx.lineWidth = Math.max(5, r * 0.09);
+ctx.beginPath();
+ctx.ellipse(0, 0, r * 1.55, r * 0.46, 0, 0, Math.PI * 2);
+ctx.stroke();
+ctx.restore();
+}
+
+const planetGradient = ctx.createRadialGradient(-r * 0.35, -r * 0.38, r * 0.08, 0, 0, r);
+planetGradient.addColorStop(0, planet.colors[0]);
+planetGradient.addColorStop(0.62, planet.colors[1]);
+planetGradient.addColorStop(1, planet.colors[2]);
+ctx.shadowColor = planet.colors[1];
+ctx.shadowBlur = r * 0.34;
+ctx.fillStyle = planetGradient;
+ctx.beginPath();
+ctx.arc(0, 0, r, 0, Math.PI * 2);
+ctx.fill();
+ctx.shadowBlur = 0;
+
+ctx.globalAlpha = 0.12;
+ctx.fillStyle = "#ffffff";
+ctx.beginPath();
+ctx.ellipse(-r * 0.18, -r * 0.12, r * 0.28, r * 0.09, -0.25, 0, Math.PI * 2);
+ctx.fill();
+ctx.restore();
+};
+
+const render = (now) => {
+ctx.clearRect(0, 0, width, height);
+
+for (const planet of planets) drawPlanet(planet, now);
+
+for (const s of stars) {
+const a = 0.35 + 0.6 * Math.sin(now * s.speed + s.phase);
+ctx.fillStyle = `rgba(${s.color}, ${a})`;
+ctx.beginPath();
+ctx.arc(s.x * width, s.y * height, s.r, 0, Math.PI * 2);
+ctx.fill();
+}
+
+for (let i = shootingStars.length - 1; i >= 0; i--) {
+const st = shootingStars[i];
+st.x += st.vx;
+st.y += st.vy;
+st.life -= 0.02;
+if (st.life <= 0) {
+shootingStars.splice(i, 1);
+continue;
+}
+ctx.save();
+ctx.strokeStyle = `rgba(255, 235, 248, ${st.life})`;
+ctx.lineWidth = 2;
+ctx.beginPath();
+ctx.moveTo(st.x, st.y);
+ctx.lineTo(st.x - st.vx * 5, st.y - st.vy * 5);
+ctx.stroke();
+ctx.restore();
+}
+
+requestAnimationFrame(render);
+};
+
+requestAnimationFrame(render);
+})();
+</script>
+</body>
+</html>
