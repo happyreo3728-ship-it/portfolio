@@ -602,3 +602,13 @@ transform: translateY(-5px);
 text-shadow: 0 0 8px rgba(255, 182, 205, 0.85),
 0 0 8px rgba(255, 255, 255, 0.5);
 }
+/* 実績カードのモックアップ画像が切れないように調整 */
+.works-grid img,
+.work-card img,
+.work-thumb img,
+.work-image img,
+.work-img img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
